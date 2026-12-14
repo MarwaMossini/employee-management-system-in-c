@@ -1,34 +1,12 @@
-# Employee Management System
+# Employee Management System in C
 
-An academic employee management application with a JavaFX interface and a console version. The project covers employee records, departments, salary calculations, and payslips.
+A command-line project developed by a team of three students. The menu lets users add and delete employee records, search by name or ID, update salaries, promote employees, and list employees by department.
 
-## Academic Context
-- Course: Object-Oriented Programming (CSCI2002), Asian University for Women (AUW).
-- Semester: Summer 2026.
-- Team: Two students.
-- Report submitted: 22 August 2026.
+## Build and run
 
-## My Contribution
-I developed the JavaFX interface, wrote Java code, and tested the application's features and interface behavior.
+With a C compiler and the CS50 library installed, run these commands from the project directory.
 
-## Features
-- Add, view, search, update, and delete employees.
-- Organize employees by department.
-- Calculate salaries and generate payslips.
-- View employee statistics and print reports.
-- Save and load employee records.
-
-## Technologies
-Java, JavaFX, and CSS.
-
-## How to Run
-1. Download and extract `EmployeeManagementSystem.zip`.
-2. Import the project into Eclipse.
-3. Configure the JavaFX SDK and run `MainApp.java`.
-
-For the console version, run `Main.java`.
-
-## Project Status
-An academic prototype built for coursework and local demonstration.
-
-Further testing and development can help address the current limitations.
+```sh
+cc employee_management.c -o employee_management -lcs50
+./employee_management
+```
